@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Shiv Sunder Pradham</h1>
+<h1 align="center">Hi 👋, I'm Shiv Sunder Pradhan</h1>
 <h3 align="center">Passionate about developing intelligent systems and solving real-world problems through AI</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=shivsunder0006&label=Profile%20views&color=0e75b6&style=flat" alt="shivsunder0006" /> </p>
